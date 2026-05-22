@@ -17,7 +17,7 @@ export default function Mission() {
       {/* Content Container */}
       <div className="relative z-10 max-w-4xl mx-auto text-center  ">
         <img src="/img/flag.png" alt="flag" className="w-15 h-15 object-contain mx-auto mb-2" />
-        <p className="text-base font-quicksand md:text-xl lg:text-2xl uppercase   tracking-wide text-gray-100 max-w-7xl mx-auto ">
+        <p className="text-base font-quicksand md:text-xl lg:text-2xl uppercase   tracking-wide text-gray-200 max-w-7xl mx-auto ">
           Depuis, sa mission reste la même :
         </p>
         <h1 className="text-4xl  font-semibold tracking-wider  text-white">
