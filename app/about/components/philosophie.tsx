@@ -101,7 +101,7 @@ export default function PhilosophieSection() {
 }
 
 // Inline 4-point star sparkle SVG (no external dep needed)
-function Sparkle({ className }) {
+function Sparkle({ className }: { className?: string }) {
   return (
     <svg
       className={className}

@@ -84,8 +84,8 @@ export default function Footer() {
         <div className="space-y-4 font-quicksand">
           <h3 className="text-[#be4e50] text-3xl font-medium">Ressources</h3>
           <ul className="space-y-2 text-gray-800 text-lg">
-            <li><a href="#" className="hover:text-black transition">La Marque</a></li>
-            <li><a href="#" className="hover:text-black transition">Routine Magic</a></li>
+            <li><a href="/about" className="hover:text-black transition">La Marque</a></li>
+            <li><a href="/routine_magic" className="hover:text-black transition">Routine Magic</a></li>
             <li><a href="#" className="hover:text-black transition">Temoignages</a></li>
             <li><a href="#" className="hover:text-black transition">Nos Offres</a></li>
           </ul>
