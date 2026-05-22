@@ -68,7 +68,7 @@ export default function Navbar() {
                       </a>
 
                       {/* Column 3 */}
-                      <a href="/expertise" className="flex-1 group/item text-center">
+                      <a href="/expert" className="flex-1 group/item text-center">
                         <div className="overflow-hidden rounded-lg aspect-square mb-3 border border-gray-100 shadow-sm">
                           <img src="/img/expertise.png" alt="Notre expertise" className="w-full h-full object-cover group-hover/item:scale-105 transition-transform duration-500" />
                         </div>
@@ -81,7 +81,7 @@ export default function Navbar() {
                       <span className="text-xs font-semibold text-gray-400 tracking-wider uppercase mb-3 block">Plus</span>
                       <ul className="space-y-3 text-sm font-medium text-gray-700">
                         <li>
-                          <a href="/engagements" className="hover:text-[#c0392b] flex items-center gap-2 transition-colors">
+                          <a href="/engagement" className="hover:text-[#c0392b] flex items-center gap-2 transition-colors">
                             <span className="w-1 h-1 bg-gray-400 rounded-full"></span>Nos engagements
                           </a>
                         </li>
@@ -100,8 +100,8 @@ export default function Navbar() {
 
           {/* Desktop Nav Links */}
           <div className="hidden lg:flex items-center gap-7 text-[13px] font-medium text-gray-700 tracking-wide">
-            <a href="#" className="hover:text-gray-900 transition-colors">La Marque</a>
-            <a href="#" className="hover:text-gray-900 transition-colors">Routine Magic</a>
+            <a href="/about" className="hover:text-gray-900 transition-colors">La Marque</a>
+            <a href="/routine_magic" className="hover:text-gray-900 transition-colors">Routine Magic</a>
             <a href="#" className="hover:text-gray-900 transition-colors">Temoignages</a>
             <a href="#" className="hover:text-gray-900 transition-colors">Nos Offres</a>
             <a href="#" className="flex items-center gap-1.5 hover:text-gray-900 transition-colors">
@@ -179,8 +179,8 @@ export default function Navbar() {
               )}
             </div>
 
-            <a href="#" className="hover:text-gray-900 py-1">La Marque</a>
-            <a href="#" className="hover:text-gray-900 py-1">Routine Magic</a>
+            <a href="/about" className="hover:text-gray-900 py-1">La Marque</a>
+            <a href="/routine_magic" className="hover:text-gray-900 py-1">Routine Magic</a>
             <a href="#" className="hover:text-gray-900 py-1">Temoignages</a>
             <a href="#" className="hover:text-gray-900 py-1">Nos Offres</a>
             <a href="#" className="hover:text-gray-900 py-1">Diagnostic Peau</a>
