@@ -85,11 +85,11 @@ export default function Navbar() {
                             <span className="w-1 h-1 bg-gray-400 rounded-full"></span>Nos engagements
                           </a>
                         </li>
-                        <li>
-                          <a href="/promesse" className="hover:text-[#c0392b] flex items-center gap-2 transition-colors">
+                        {/* <li> */}
+                          {/* <a href="/promesse" className="hover:text-[#c0392b] flex items-center gap-2 transition-colors">
                             <span className="w-1 h-1 bg-gray-400 rounded-full"></span>Notre promesse
-                          </a>
-                        </li>
+                          </a> */}
+                        {/* </li> */}
                       </ul>
                     </div>
                   </div>

@@ -20,7 +20,7 @@ export default function BrandMissionSection() {
           </h2>
           <div className="text-gray-900 space-y-4 font-quicksand text-md md:text-lg leading-normal text-justify">
             <p>
-              chaque produit est pensé pour illuminer, protéger et sublimer la peau. Offrir des soins dermatologiques innovants, sûrs et efficaces pour aider chaque personne à retrouver un teint uniforme et éclatant.
+              Chaque produit est pensé pour illuminer, protéger et sublimer la peau. Offrir des soins dermatologiques innovants, sûrs et efficaces pour aider chaque personne à retrouver un teint uniforme et éclatant.
             </p>
             <p>
               Avec Magiclear, chaque geste de soin devient un moment doux et protecteur où la peau retrouve uniformité, éclat et douceur, tout en respectant sa sensibilité naturelle.

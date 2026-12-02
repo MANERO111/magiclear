@@ -19,6 +19,7 @@ const slides = [
     bgColor: "bg-white",
     imageSrc: "/img/layer1.png",
     imageAlt: "Magiclear dermatologists with skincare products",
+    url : "/about"
   },
   {
     id: 2,
@@ -27,6 +28,7 @@ const slides = [
     bgColor: "bg-[#fdf8f6]",
     imageSrc: "/img/layer2.png",
     imageAlt: "Magiclear skincare products",
+    url : "/routine_magic"
   },
   {
     id: 3,
@@ -36,6 +38,7 @@ const slides = [
     bgColor: "bg-[#f9f5f0]",
     imageSrc: "/img/layer3.png",
     imageAlt: "Magiclear results",
+    url : "/routine_magic"
   },
   {
     id: 4,
@@ -45,6 +48,7 @@ const slides = [
     bgColor: "bg-white",
     imageSrc: "/img/layer4.png",
     imageAlt: "Swiss expertise skincare",
+    url : "/expert"
   },
 ];
 
@@ -240,7 +244,7 @@ export default function HeroCarousel() {
               null
             }
           <a
-            href="#"
+            href={slide.url}
             className="animate-fade-up-delay inline-flex items-center gap-2 border bg-[#be4e50] text-white md:text-md text-xs tracking-[0.18em] uppercase px-4 py-3 w-fit hover:bg-white hover:text-[#be4e50] transition-all duration-300 group"
             style={{ fontFamily: "var(--font-quicksand), sans-serif" }}
           >

@@ -8,7 +8,7 @@ export default function Result() {
             <span className='text-black text-2xl font-semibold'>Resultat</span>
         </div>
         <span className='text-sm md:text-lg text-gray-900 text-center'>
-            des soins puissants, équilibrés et respectueux, qui agissent en profondeur pour <br className='hidden md:inline' />
+            Des soins puissants, équilibrés et respectueux, qui agissent en profondeur pour <br className='hidden md:inline' />
             transformer visiblement la peau, réduire les taches et raviver l’éclat jour après jour.
         </span>
     </section>
