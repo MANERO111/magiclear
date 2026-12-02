@@ -10,7 +10,6 @@ export default function HeroSection() {
         className="absolute inset-0 bg-cover bg-center bg-no-repeat  "
         style={{ backgroundImage: `url('/img/years.png')` }}
       />
-      
       {/* Dark Overlay for Text Legibility */}
       <div className="absolute inset-0 bg-linear-to-r from-black/20 via-black/10 to-black/20  " />
 
