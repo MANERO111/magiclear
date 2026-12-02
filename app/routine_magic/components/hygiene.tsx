@@ -6,7 +6,7 @@ export default function ProductTabsSection() {
   const products = Array(4).fill({
     title: "Sérum clarifiant à action rapide",
     price: "355.00 DH",
-    image: "img/eclat1.png" // Replace with your actual product image path
+    image: "/img/eclat1.png" // Replace with your actual product image path
   });
 
   return (

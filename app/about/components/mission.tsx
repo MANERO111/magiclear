@@ -8,7 +8,7 @@ export default function Mission() {
       {/* Note: Replace '/images/tennis-player.jpg' with your actual image path */}
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat rounded-t-4xl "
-        style={{ backgroundImage: `url('img/mission.png')` }}
+        style={{ backgroundImage: `url('/img/mission.png')` }}
       />
       
       {/* Dark Overlay for Text Legibility */}

@@ -20,7 +20,7 @@ export default function Reconue() {
         <div className="bg-[#F9F9F9] rounded-2xl overflow-hidden aspect-[4/4] flex items-center justify-center ">
           {/* Replace this placeholder with your exact collage image */}
           <img 
-            src="img/expert_science.png" 
+            src="/img/expert_science.png" 
             alt="Magiclear product range" 
             className="w-full h-full object-cover mix-blend-multiply" 
           />

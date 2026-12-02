@@ -7,7 +7,7 @@ export default function HeroSection() {
       {/* Note: Replace '/images/tennis-player.jpg' with your actual image path */}
       <div 
         className="absolute inset-0 bg-cover bg-bottom bg-no-repeat  flex items-start justify-center"
-        style={{ backgroundImage: `url('img/expert_hero.png')` }}
+        style={{ backgroundImage: `url('/img/expert_hero.png')` }}
       >
         <h1 className='text-[#be4e50] text-4xl  font-bold mt-30'>
             Notre approche scientifique

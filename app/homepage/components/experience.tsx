@@ -4,11 +4,11 @@ import React, { useRef, useEffect } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 
 const REVIEWS = [
-  { id: 1, image: 'img/exp1.png', alt: 'Review 1' },
-  { id: 2, image: 'img/exp2.png', alt: 'Review 2' },
-  { id: 3, image: 'img/exp3.png', alt: 'Review 3' },
-  { id: 4, image: 'img/exp4.png', alt: 'Review 4' },
-  { id: 5, image: 'img/exp5.png', alt: 'Review 5' },
+  { id: 1, image: '/img/exp1.png', alt: 'Review 1' },
+  { id: 2, image: '/img/exp2.png', alt: 'Review 2' },
+  { id: 3, image: '/img/exp3.png', alt: 'Review 3' },
+  { id: 4, image: '/img/exp4.png', alt: 'Review 4' },
+  { id: 5, image: '/img/exp5.png', alt: 'Review 5' },
 ];
 
 export default function ReviewSection() {

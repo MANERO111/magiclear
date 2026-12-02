@@ -8,7 +8,7 @@ export default function HeroSection() {
       {/* Note: Replace '/images/tennis-player.jpg' with your actual image path */}
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat  "
-        style={{ backgroundImage: `url('img/partenair_hero.png')` }}
+        style={{ backgroundImage: `url('/img/partenair_hero.png')` }}
       />
       
       {/* Dark Overlay for Text Legibility */}

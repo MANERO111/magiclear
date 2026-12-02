@@ -42,8 +42,6 @@ export default function Navbar() {
             {/* Desktop Dropdown (Hidden entirely below large viewports) */}
             <div className="hidden lg:block absolute left-0 top-full pt-4 w-[900px] xl:w-[960px] max-w-[960px] pointer-events-none opacity-0 translate-y-2 scale-[0.98] group-hover:pointer-events-auto group-hover:opacity-100 group-hover:translate-y-0 group-hover:scale-100 transition-all duration-300 ease-out origin-top-left z-50">
               <div className="bg-white/90 backdrop-blur-md shadow-xl border border-gray-100 p-8 relative overflow-hidden rounded-xl">
-                <div className="absolute inset-0 bg-[url('/img/dropdown-bg-face.jpg')] bg-cover bg-right opacity-5 pointer-events-none z-0" />
-
                 <div className="relative z-10 w-full">
                   <h2 className="text-3xl font-medium tracking-wide text-gray-800 mb-6 text-left">
                     La solution <span className="text-[#c0392b] font-semibold">Magic</span> pour une peau <span className="text-[#c0392b] font-semibold">Clear</span>
@@ -110,7 +108,7 @@ export default function Navbar() {
             <a href="#" className="flex items-center gap-1.5 text-[#c0392b] hover:text-[#a93226] transition-colors">
               <Hexagon className="w-4 h-4" />MCL Lovers
             </a>
-            <a href="#" className="text-[#c0392b] font-semibold hover:text-[#a93226] transition-colors">Catalogue</a>
+            <a href="/CatalogueMAGICLEAR1.pdf" target="_blank" rel="noopener noreferrer" className="text-[#c0392b] font-semibold hover:text-[#a93226] transition-colors">Catalogue</a>
           </div>
 
           {/* Right icons */}

@@ -8,7 +8,7 @@ export default function Actifs() {
       {/* Note: Replace '/images/tennis-player.jpg' with your actual image path */}
       <div 
         className="absolute inset-0 bg-cover bg-bottom   flex items-start justify-center"
-        style={{ backgroundImage: `url('img/actif.png')` }}
+        style={{ backgroundImage: `url('/img/actif.png')` }}
       >
         <h1 className='text-[#be4e50] text-5xl  font-bold mt-30'>
             les actifs clés
