@@ -38,7 +38,7 @@ export default function MagicClearSection() {
     <section className="w-full bg-white py-14 px-4">
       {/* Title */}
       <h2 className="text-center text-[#c0392b] font-quicksand font-bold text-3xl md:text-4xl tracking-widest uppercase mb-10">
-        Pourquoi MagicClear fait la différence&nbsp;?
+        Pourquoi MagiClear fait la différence&nbsp;?
       </h2>
 
       {/* Cards */}
